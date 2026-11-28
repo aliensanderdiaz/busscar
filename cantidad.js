@@ -2,7 +2,7 @@
 
 // Aunque podrian ser menos pero habria que buscar el limite
 
-let final = 320
+let final = 80
 
 
 
