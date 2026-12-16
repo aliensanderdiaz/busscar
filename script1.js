@@ -1936,9 +1936,9 @@ let perfiles = [
   {
     "celular": "3n1n2n7n5n7n7n5n0n4n",
     "rato": 1,
-    "media": 1,
-    "hora": 1,
-    "lugar": "",
+    "media": 100,
+    "hora": 200,
+    "lugar": "cnhnanpninnnenrnon",
     "codigos": [
       "2n6n8n3n8n1n5n0n",
       "2n6n8n7n9n5n9n7n"
@@ -1947,7 +1947,7 @@ let perfiles = [
     "images": [
       "2n0n2n6n/n1n2n/n0n8n/n7n5n/n8ncnbn0n6nbn1nbnbncnfn3nfn7n4nendn8n1nfn7nbn6n7ncn6nbn7ndn8n7n5n.njnpngn"
     ],
-    "mensaje": "nnan"
+    "mensaje": " ntnun nmnonmnennntnon nsnenrnvnincninon ndnen ncnonmnpnanan npnanrnan nandnunlntnonsn nunnn nmnonmnennntnon nensnpnencninanln nlnlnennnon ndnen nsnennnsnunanlnindnandn ncnanrninon nyn ncnonmnpnlnincn"
   },
   {
     "celular": "3n1n4n2n7n6n8n3n6n5n",

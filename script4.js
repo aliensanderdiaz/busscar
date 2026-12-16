@@ -1334,8 +1334,8 @@ let perfiles = [
     ]
   },
   {
-    "lugar": "",
-    "detalles": "1-1-1",
+    "lugar": "chapinero",
+    "detalles": "200-100-1",
     "codes": [
       {
         "indice": 147,
