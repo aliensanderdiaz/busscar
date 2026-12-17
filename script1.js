@@ -2042,7 +2042,7 @@ let perfiles = [
     "rato": 80,
     "media": 100,
     "hora": 1,
-    "lugar": "",
+    "lugar": "pnennntnhnonunsnen",
     "codigos": [
       "2n6n8n9n6n3n9n2n"
     ],

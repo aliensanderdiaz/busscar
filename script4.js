@@ -1556,7 +1556,7 @@ let perfiles = [
     ]
   },
   {
-    "lugar": "",
+    "lugar": "penthouse",
     "detalles": "1-100-80",
     "codes": [
       {
