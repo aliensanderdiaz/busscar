@@ -1,131 +1,5 @@
 let perfiles = [
   {
-    "celular": "3n2n1n2n2n1n9n6n0n2n",
-    "rato": 0,
-    "media": 0,
-    "hora": 0,
-    "lugar": "nnon",
-    "codigos": [
-      "2n4n8n3n3n3n5n0n",
-      "2n4n8n3n7n7n8n8n",
-      "2n4n8n7n1n9n9n3n",
-      "2n4n9n3n8n2n3n5n",
-      "2n4n9n9n5n7n9n9n",
-      "2n5n0n0n6n5n6n9n",
-      "2n5n1n6n2n7n0n8n",
-      "2n5n1n6n2n9n6n2n",
-      "2n5n1n6n4n0n9n3n",
-      "2n5n1n8n3n9n4n6n",
-      "2n5n1n8n8n4n3n0n",
-      "2n5n1n9n3n8n4n6n",
-      "2n5n1n9n3n9n5n9n",
-      "2n5n2n4n4n5n6n6n",
-      "2n5n2n4n8n7n1n3n",
-      "2n5n2n5n5n5n2n5n",
-      "2n5n2n5n8n7n1n1n",
-      "2n5n2n7n3n6n2n6n",
-      "2n5n2n9n2n4n8n3n",
-      "2n5n2n9n5n7n2n3n",
-      "2n5n3n0n6n8n7n2n",
-      "2n5n3n0n6n9n0n7n",
-      "2n5n3n0n6n9n5n6n",
-      "2n5n3n0n7n4n6n3n",
-      "2n5n3n0n9n5n0n2n",
-      "2n5n3n1n3n1n2n1n",
-      "2n5n3n8n3n6n5n3n",
-      "2n5n4n0n1n2n0n4n",
-      "2n5n4n2n3n4n6n3n",
-      "2n5n4n3n6n1n5n8n",
-      "2n5n4n4n1n0n4n2n",
-      "2n5n4n4n4n2n4n6n",
-      "2n5n4n5n9n8n5n6n",
-      "2n5n4n5n9n8n6n9n",
-      "2n5n4n9n0n8n2n4n",
-      "2n5n4n9n0n8n4n5n",
-      "2n5n4n9n0n8n7n8n",
-      "2n5n5n2n2n6n1n5n",
-      "2n5n5n6n3n1n1n5n",
-      "2n5n5n6n3n1n6n1n",
-      "2n5n8n4n4n8n5n1n",
-      "2n6n2n5n7n9n5n8n",
-      "2n6n4n3n7n1n3n3n",
-      "2n6n5n0n5n9n7n1n",
-      "2n6n6n9n5n1n7n0n",
-      "2n6n7n8n9n0n8n0n",
-      "2n6n8n3n0n0n9n5n"
-    ],
-    "otrosNumeros": [
-      "3n2n0n8n7n6n7n7n4n9n",
-      "3n1n3n8n2n5n4n4n0n7n",
-      "3n2n1n3n5n0n1n1n3n1n",
-      "3n2n3n2n3n3n8n1n3n0n",
-      "3n2n3n2n2n7n2n9n6n8n",
-      "3n2n3n2n8n1n7n2n3n8n",
-      "3n1n4n4n7n4n1n3n1n1n",
-      "3n2n3n2n3n4n8n9n4n2n",
-      "3n1n7n7n9n6n2n4n2n6n",
-      "3n1n6n3n3n0n6n3n2n3n",
-      "3n2n0n4n7n5n9n6n6n3n",
-      "3n1n6n9n4n0n3n9n4n8n"
-    ],
-    "images": [
-      "2n0n2n5n/n1n0n/n0n2n/ndnen/n4n1ndnen8n3n5n0n2n6n0n3n1n3n0n7n4n3nanfnfn4n9n2n8n2nen0n2n1nbnfn.njnpngn"
-    ],
-    "mensaje": "rnensnenrnvnandnon nlnan nmnonnnan"
-  },
-  {
-    "celular": "3n2n2n9n5n6n8n1n3n5n",
-    "rato": 70,
-    "media": 100,
-    "hora": 130,
-    "lugar": "sninnngnanpnunrn",
-    "codigos": [
-      "2n5n3n3n0n1n8n5n",
-      "2n5n9n9n4n7n0n6n"
-    ],
-    "otrosNumeros": [],
-    "images": [
-      "2n0n2n5n/n0n7n/n2n0n/nbn1n/n3n9ndn3nan5n4n0n7n7n5nen4nen3nfn9n4n9n8n6n9n5n2ncnen2nfn0ndn5n6n.njnpngn"
-    ],
-    "mensaje": "hnonlnan nanmnonrn ncnonlngnennnon ndnensnenandnon nsnonyn ntnanln ncnunanln nan nlnansn nfnontnonsn ndnen nmnin npnenrnfninln npninenln ncnannnenlnan npnenlnin nnnengnrnan ncnonnn ncnhnoncnhnintnon n"
-  },
-  {
-    "celular": "3n2n3n2n1n0n4n5n5n7n",
-    "rato": 70,
-    "media": 100,
-    "hora": 150,
-    "lugar": "nnon",
-    "codigos": [
-      "2n2n9n5n4n9n5n2n",
-      "2n3n0n8n2n4n9n3n",
-      "2n4n3n5n5n0n1n9n",
-      "2n4n3n5n5n8n0n1n",
-      "2n4n3n6n1n3n4n9n",
-      "2n4n4n2n6n6n6n6n",
-      "2n5n9n0n4n7n6n2n",
-      "2n5n9n0n5n2n5n7n",
-      "2n5n9n0n5n2n9n5n",
-      "2n5n9n0n7n2n6n9n",
-      "2n5n9n1n4n9n5n5n",
-      "2n6n6n6n8n1n1n5n",
-      "2n6n7n0n7n7n9n6n",
-      "2n6n7n0n8n2n1n1n",
-      "2n6n7n1n0n9n1n2n",
-      "2n6n7n1n3n4n5n9n",
-      "2n6n7n1n3n5n0n3n",
-      "2n6n8n9n2n6n9n2n",
-      "2n6n8n9n2n7n6n9n",
-      "2n6n8n9n2n7n7n4n",
-      "2n6n9n0n2n0n9n6n",
-      "2n6n9n0n2n1n1n2n"
-    ],
-    "otrosNumeros": [],
-    "images": [
-      "2n0n2n4n/n0n1n/n3n0n/ncnen/n0nan8n2n6n0n8nfn6n6n3nbn9ndn8n5n7n3n3n5n2n6nan9nan4n1n5nancn8n9n.njnpngn"
-    ],
-    "mensaje": "cnonmnenrncninanln nvninenjnan nhnonlnan nanmnonrn nsncnonrntn nmnandnunrnintnan nvninpn n3n8n nanonsn ntnen nonfnrnenzncnon nunnn nmnonmnennntnon ndnen nrnenlnanjnancninnn ncnanrninon nyn ncnonnnenxn"
-  },
-  {
     "celular": "3n1n5n2n9n9n2n1n2n7n",
     "rato": 60,
     "media": 80,
@@ -200,25 +74,6 @@ let perfiles = [
     "mensaje": "nnon nmnen ngnunsntnan ncnansnanbnonnnintnan nnnunenvnan nennn nnneninvnan ntnrnantnonsn ndnen nanmnannntnensn nbnensnonsn nyn ncnanrnincninansn nrnantnon n5n0n0n0n0n nmninln nsnenxnon nonrnanln nyn n"
   },
   {
-    "celular": "3n2n2n8n0n3n4n2n8n6n",
-    "rato": 1,
-    "media": 1,
-    "hora": 200,
-    "lugar": "dnonmnincninlninon",
-    "codigos": [
-      "2n6n8n0n8n8n8n9n",
-      "2n6n8n7n8n3n1n7n"
-    ],
-    "otrosNumeros": [
-      "3n1n3n2n7n4n4n9n3n7n"
-    ],
-    "images": [
-      "2n0n2n6n/n1n2n/n2n2n/n6nen/n6n0n1n5nanbn0nfn6n0n1n4n8ndn7ncn7nfnbncn6n8n2n9n9nfn3nan5n6n6n6n.njnpngn",
-      "2n0n2n6n/n1n1n/n0n4n/n5nbn/n8n8nenandndnenbnancnen0nfn9ndndn7nbn5n4nfn0nanen9n8nbnbnan9nfn7n.njnpngn"
-    ],
-    "mensaje": "mnin nnnonmnbnrnen nensn nlnunnnan ntnennngnon n2n0n nanonsn nmnin ntnanrninfnan nsnonnn n2n0n0n npnonrn nhnonrnan nnnon ntnennngnon nsnintninon nsnonlnon ndnonmnincninlninonsn nmnen ngnunsntnan nbnrn"
-  },
-  {
     "celular": "3n0n1n7n6n7n1n6n0n4n",
     "rato": 60,
     "media": 80,
@@ -251,6 +106,30 @@ let perfiles = [
     "mensaje": "sninnngnanpnunrn ncnanrnan ndnen nvninenjnan nenln nmnenjnonrn nsnenxnon ncnonnn nlnunjnunrninan npnlnancnenrn npnansninnn nyn nmnonrnbnon ndnenlnincninonsnon nonrnanln nbnaninlnen nenrntnincnon nlnan"
   },
   {
+    "celular": "3n2n2n7n4n6n1n7n3n0n",
+    "rato": 70,
+    "media": 100,
+    "hora": 150,
+    "lugar": "sninnngnanpnunrn",
+    "codigos": [
+      "2n6n8n1n9n1n9n0n",
+      "2n6n8n2n4n1n2n4n",
+      "2n6n8n4n4n1n0n6n",
+      "2n6n8n5n0n7n1n1n",
+      "2n6n8n5n0n8n3n8n",
+      "2n6n8n7n4n8n6n6n",
+      "2n6n8n9n6n3n4n8n",
+      "2n6n8n9n7n3n1n4n",
+      "2n6n8n9n9n3n3n0n",
+      "2n6n9n1n3n5n9n8n"
+    ],
+    "otrosNumeros": [],
+    "images": [
+      "2n0n2n6n/n1n1n/n2n4n/n6nan/n7n3n9nan3n7n7n7nan8n5nan8ndnen0n9n7n6nen4nen0ndn7n5n7ndn7n7n2ncn.njnpngn"
+    ],
+    "mensaje": "hnonlnan nanmnonrn ncnonmnon nensntnansn nunnn ngnunsntnon nsnanlnundnanrntnen nmnunjnenrn nrnencnonnnoncnindnan nnnancninonnnanln nhnen ninnntnenrnnnancninonnnanln nsnonyn nxninmnennnan nmnunjnenrn n"
+  },
+  {
     "celular": "3n1n3n3n8n9n3n6n6n4n",
     "rato": 70,
     "media": 90,
@@ -281,43 +160,75 @@ let perfiles = [
     "mensaje": "snanlnindnan ndnen nnneninvnan nhnonlnanananan nsnin nmnin nnnonmnbnrnen nensn nnncnonln ntnennngnon n1n9n nanonsn n1n0n0nonpnintnan ncnonlnonmnbninannnanmnin nsnenrnvnincninonsn ncnonsntnanpnonsnensn"
   },
   {
-    "celular": "3n1n2n2n3n0n5n0n5n3n",
-    "rato": 1,
-    "media": 1,
-    "hora": 1,
-    "lugar": "nnon",
-    "codigos": [
-      "2n6n4n6n6n1n8n2n",
-      "2n6n4n7n9n3n1n8n",
-      "2n6n5n2n1n6n6n0n",
-      "2n6n7n3n2n3n5n3n",
-      "2n6n8n7n6n7n9n3n"
-    ],
-    "otrosNumeros": [
-      "3n2n1n3n2n3n3n1n0n8n"
-    ],
-    "images": [
-      "2n0n2n6n/n1n1n/n2n4n/n9nen/ndn4nanbnan8n6ncn2n0n8n8nendncn5nan6nbn4nbn6n4ndnan6n4n5nan3n9n6n.njnpngn",
-      "2n0n2n6n/n0n5n/n2n5n/nfncn/n1nan6n3nan7n5nendnbn7n6n6n0n8n0ncn7n4nanen8n0n3n7nen2nfn5n6n5n0n.njnpngn"
-    ],
-    "mensaje": "vninenjnan"
-  },
-  {
-    "celular": "3n1n2n6n0n1n2n6n5n6n",
-    "rato": 80,
+    "celular": "3n2n2n9n5n6n8n1n3n5n",
+    "rato": 70,
     "media": 100,
-    "hora": 150,
+    "hora": 130,
     "lugar": "sninnngnanpnunrn",
     "codigos": [
-      "2n6n8n2n0n3n8n1n",
-      "2n6n8n2n0n3n8n4n",
-      "2n6n8n2n0n4n0n0n"
+      "2n5n3n3n0n1n8n5n",
+      "2n5n9n9n4n7n0n6n"
     ],
     "otrosNumeros": [],
     "images": [
-      "2n0n2n6n/n1n1n/n1n0n/nen2n/nbn6n1n6nan2ncndnan6nfn8n4ndnbn8n1n3nbnfn5nanfn9n0n5nenenbnbnbn1n.njnpngn"
+      "2n0n2n5n/n0n7n/n2n0n/nbn1n/n3n9ndn3nan5n4n0n7n7n5nen4nen3nfn9n4n9n8n6n9n5n2ncnen2nfn0ndn5n6n.njnpngn"
     ],
-    "mensaje": "tnanrninfnansn ndninsnpnonnninbnlnensn nrnantnon n8n0n0n0n0n nandnincninonnnanln nrnantnon nannnanln n2n0n0n nennncnunennntnrnon ncnonnn npnrnontnencncninnn ndninfnenrnennntnensn npnonsnincninonnnensn"
+    "mensaje": "hnonlnan nanmnonrn ncnonlngnennnon ndnensnenandnon nsnonyn ntnanln ncnunanln nan nlnansn nfnontnonsn ndnen nmnin npnenrnfninln npninenln ncnannnenlnan npnenlnin nnnengnrnan ncnonnn ncnhnoncnhnintnon n"
+  },
+  {
+    "celular": "3n2n3n2n1n0n4n5n5n7n",
+    "rato": 70,
+    "media": 100,
+    "hora": 150,
+    "lugar": "nnon",
+    "codigos": [
+      "2n2n9n5n4n9n5n2n",
+      "2n3n0n8n2n4n9n3n",
+      "2n4n3n5n5n0n1n9n",
+      "2n4n3n5n5n8n0n1n",
+      "2n4n3n6n1n3n4n9n",
+      "2n4n4n2n6n6n6n6n",
+      "2n5n9n0n4n7n6n2n",
+      "2n5n9n0n5n2n5n7n",
+      "2n5n9n0n5n2n9n5n",
+      "2n5n9n0n7n2n6n9n",
+      "2n5n9n1n4n9n5n5n",
+      "2n6n6n6n8n1n1n5n",
+      "2n6n7n0n7n7n9n6n",
+      "2n6n7n0n8n2n1n1n",
+      "2n6n7n1n0n9n1n2n",
+      "2n6n7n1n3n4n5n9n",
+      "2n6n7n1n3n5n0n3n",
+      "2n6n8n9n2n6n9n2n",
+      "2n6n8n9n2n7n6n9n",
+      "2n6n8n9n2n7n7n4n",
+      "2n6n9n0n2n0n9n6n",
+      "2n6n9n0n2n1n1n2n"
+    ],
+    "otrosNumeros": [],
+    "images": [
+      "2n0n2n4n/n0n1n/n3n0n/ncnen/n0nan8n2n6n0n8nfn6n6n3nbn9ndn8n5n7n3n3n5n2n6nan9nan4n1n5nancn8n9n.njnpngn"
+    ],
+    "mensaje": "cnonmnenrncninanln nvninenjnan nhnonlnan nanmnonrn nsncnonrntn nmnandnunrnintnan nvninpn n3n8n nanonsn ntnen nonfnrnenzncnon nunnn nmnonmnennntnon ndnen nrnenlnanjnancninnn ncnanrninon nyn ncnonnnenxn"
+  },
+  {
+    "celular": "3n2n2n8n0n3n4n2n8n6n",
+    "rato": 1,
+    "media": 1,
+    "hora": 200,
+    "lugar": "dnonmnincninlninon",
+    "codigos": [
+      "2n6n8n0n8n8n8n9n",
+      "2n6n8n7n8n3n1n7n"
+    ],
+    "otrosNumeros": [
+      "3n1n3n2n7n4n4n9n3n7n"
+    ],
+    "images": [
+      "2n0n2n6n/n1n2n/n2n2n/n6nen/n6n0n1n5nanbn0nfn6n0n1n4n8ndn7ncn7nfnbncn6n8n2n9n9nfn3nan5n6n6n6n.njnpngn",
+      "2n0n2n6n/n1n1n/n0n4n/n5nbn/n8n8nenandndnenbnancnen0nfn9ndndn7nbn5n4nfn0nanen9n8nbnbnan9nfn7n.njnpngn"
+    ],
+    "mensaje": "mnin nnnonmnbnrnen nensn nlnunnnan ntnennngnon n2n0n nanonsn nmnin ntnanrninfnan nsnonnn n2n0n0n npnonrn nhnonrnan nnnon ntnennngnon nsnintninon nsnonlnon ndnonmnincninlninonsn nmnen ngnunsntnan nbnrn"
   },
   {
     "celular": "3n0n4n6n3n7n5n4n4n7n",
@@ -337,65 +248,45 @@ let perfiles = [
     "mensaje": "hnonlnan nmnin nanmnonrnqnunen nrnincnon nvnenrntnen npnonrn nanqnun nmnin nnnonmnbnrnen nensn nlnunnnan ngnanrnannntninznon nunnn nsnenrnvnincninon nmnunyn ncnonmnpnlnancninennntnen nyn nensntnonyn n"
   },
   {
-    "celular": "3n0n0n8n7n7n9n0n9n1n",
-    "rato": 50,
-    "media": 70,
-    "hora": 130,
-    "lugar": "pnintnanlnintnon",
+    "celular": "3n2n1n2n3n1n3n7n2n2n",
+    "rato": 80,
+    "media": 110,
+    "hora": 200,
+    "lugar": "hnonmnencnennntnenrn",
     "codigos": [
-      "2n5n8n5n0n4n5n8n",
-      "2n5n8n5n0n4n9n1n",
-      "2n5n8n5n0n9n0n9n",
-      "2n5n8n5n6n6n4n6n",
-      "2n5n9n3n1n3n0n1n",
-      "2n5n9n3n1n3n1n9n",
-      "2n5n9n3n1n3n2n1n",
-      "2n5n9n3n1n3n3n1n"
-    ],
-    "otrosNumeros": [],
-    "images": [
-      "2n0n2n5n/n0n6n/n1n2n/nfn5n/n2ncn3n4ncn1n4n6n1n1n8nan7ndn5ndnbnen2n4n2ncndnanenfn2nenbn7n2n5n.njnpngn"
-    ],
-    "mensaje": "hnonlnan nanmnonrn nmnen nennncnannntnan nmnuncnhnon nenln nsnenxnon nbnenbnencnintnon nansn nqn nmnen nennncnannntnanrninan nvnanmnonsn nan nhnancnenrnlnon nbninennn ndnenlnincninonsnon n5n0n0n0n0n n"
-  },
-  {
-    "celular": "3n1n4n4n3n3n3n5n4n8n",
-    "rato": 130,
-    "media": 1,
-    "hora": 180,
-    "lugar": "dnonmnincninlninon",
-    "codigos": [
-      "2n6n6n1n8n2n9n4n",
-      "2n6n7n0n8n9n8n4n",
-      "2n6n8n0n7n8n9n4n"
+      "2n3n8n3n3n7n1n1n",
+      "2n4n0n9n3n7n2n5n",
+      "2n4n9n6n2n1n6n5n",
+      "2n5n0n7n6n6n1n4n",
+      "2n5n0n7n9n6n5n8n",
+      "2n5n0n9n6n8n6n8n",
+      "2n5n1n2n4n8n6n5n",
+      "2n5n5n0n3n0n3n3n",
+      "2n5n5n0n3n7n2n6n",
+      "2n5n5n3n9n6n0n8n",
+      "2n5n7n1n2n3n3n8n",
+      "2n5n7n1n2n3n7n1n",
+      "2n5n7n6n2n6n8n5n",
+      "2n5n7n7n1n8n4n4n",
+      "2n5n7n7n4n3n8n2n",
+      "2n5n8n3n5n1n2n1n",
+      "2n5n8n3n5n1n3n4n",
+      "2n6n1n5n5n8n3n5n",
+      "2n6n1n5n5n8n5n8n",
+      "2n6n1n6n6n1n8n3n",
+      "2n6n1n6n6n1n9n5n",
+      "2n6n2n1n5n6n7n5n",
+      "2n6n3n2n7n8n4n2n",
+      "2n6n6n3n3n0n8n0n"
     ],
     "otrosNumeros": [
-      "3n1n7n0n8n2n9n2n2n3n"
+      "3n1n4n5n7n8n5n9n8n1n1n",
+      "3n0n2n5n9n4n4n6n0n1n"
     ],
     "images": [
-      "2n0n2n6n/n0n7n/n2n8n/nbncn/n6ndn3n6n1n1ncn8n3n6n3n7n3n4n4n8nanbn5n0ndn0n9n9ncnan9n8n5nan1nan.njnpngn"
+      "2n0n2n5n/n1n1n/n2n3n/n5n0n/nenbn3nan1ndnan0n8nen1n4n1n6n2n6n7n8n2n1n0nbnbnan3ndn8n7nen0n1n9n.njnpngn"
     ],
-    "mensaje": "hnonlnan nmnin nanmnonrn nsnonyn nannntnonnnenlnlnan ntnen nonfnrnenzncnon nenlnengnannncninan nsnennnsnunanlnindnandn nyn ndninsncnrnencninnn nennn nunnnan nsnonlnan nenxnpnenrninennncninan nsnin nbn"
-  },
-  {
-    "celular": "3n2n1n3n0n1n8n3n9n2n",
-    "rato": 70,
-    "media": 100,
-    "hora": 160,
-    "lugar": "sninnngnanpnunrn",
-    "codigos": [
-      "2n6n7n2n5n5n5n6n",
-      "2n6n8n1n9n4n8n9n",
-      "2n6n8n1n9n5n0n0n"
-    ],
-    "otrosNumeros": [
-      "3n2n1n2n0n8n8n5n1n5n"
-    ],
-    "images": [
-      "2n0n2n6n/n1n0n/n1n3n/n0ndn/n4n5n8n5nen0ncn7nen5n3n2n0nbn4n3n9nbn7nfn6n0n6n3nfnan7ncndnbndn2n.njnpngn",
-      "2n0n2n6n/n0n9n/n2n5n/ndnbn/n1n9n5ndnfn9n1nenbn3n8n2n7nbnbndn8ncn9nan7nancncn5ndn6nbn6n9n2n8n.njnpngn"
-    ],
-    "mensaje": "hnonlnan nanmnonrn nunbnincnancninnn ncnanlnln n3n nbn n1n4n n4n2n nanlntnincnon nhnontnenln nsninnngnanpnunrn ncnonnnfninrnmnanrn n1n0n nmninnnuntnonsn nannntnensn ndnen npnansnanrn nennntnrnandnan n"
+    "mensaje": "snonyn nunnnan nhnenrnmnonsnan nmnen nlnlnanmnon nnninknonln nensncnonrntnsn nancnonmnpnanannntnen njnonvnennn nsnenxnin nyn nmnunyn ncnonmnpnlnancninennntnen nmnin nmninrnandnan nensn ntnannn ninnnon"
   },
   {
     "celular": "3n1n1n4n5n2n8n8n5n6n",
@@ -421,6 +312,28 @@ let perfiles = [
       "2n0n2n6n/n0n5n/n2n2n/n0n2n/n6n7ncn7ndndn6n2ndnan8ncnan6n8n2ncnbn5n0n0nbn4n2n3n1n1nfnen5n0nfn.njnpngn"
     ],
     "mensaje": "nnan"
+  },
+  {
+    "celular": "3n0n0n8n7n7n9n0n9n1n",
+    "rato": 50,
+    "media": 70,
+    "hora": 130,
+    "lugar": "pnintnanlnintnon",
+    "codigos": [
+      "2n5n8n5n0n4n5n8n",
+      "2n5n8n5n0n4n9n1n",
+      "2n5n8n5n0n9n0n9n",
+      "2n5n8n5n6n6n4n6n",
+      "2n5n9n3n1n3n0n1n",
+      "2n5n9n3n1n3n1n9n",
+      "2n5n9n3n1n3n2n1n",
+      "2n5n9n3n1n3n3n1n"
+    ],
+    "otrosNumeros": [],
+    "images": [
+      "2n0n2n5n/n0n6n/n1n2n/nfn5n/n2ncn3n4ncn1n4n6n1n1n8nan7ndn5ndnbnen2n4n2ncndnanenfn2nenbn7n2n5n.njnpngn"
+    ],
+    "mensaje": "hnonlnan nanmnonrn nmnen nennncnannntnan nmnuncnhnon nenln nsnenxnon nbnenbnencnintnon nansn nqn nmnen nennncnannntnanrninan nvnanmnonsn nan nhnancnenrnlnon nbninennn ndnenlnincninonsnon n5n0n0n0n0n n"
   },
   {
     "celular": "3n2n1n3n4n6n3n7n2n2n",
@@ -463,26 +376,6 @@ let perfiles = [
     "mensaje": "dnunlncnen npnencnandnon"
   },
   {
-    "celular": "3n5n0n6n0n8n9n5n3n3n",
-    "rato": 80,
-    "media": 120,
-    "hora": 160,
-    "lugar": "cnhnanpninnnenrnon",
-    "codigos": [
-      "2n5n7n6n1n8n8n2n",
-      "2n5n7n7n4n6n0n6n",
-      "2n5n7n7n8n3n7n2n",
-      "2n6n1n0n9n0n6n3n",
-      "2n6n1n8n7n4n4n0n"
-    ],
-    "otrosNumeros": [],
-    "images": [
-      "2n0n2n6n/n1n1n/n1n0n/n2n2n/n3n4n7n3ncn1ncndnan9n5n7nbn3nenfn6nfncncnfnfn7ndn0n5n6n6nencn2nfn.njnpngn",
-      "2n0n2n5n/n0n8n/n2n9n/nfn1n/nanbnen4n9ndn7nfn7n5nen5ndncncn4n6n9nfn7nbn0n5nbn1nbn1n0n0nen4nan.njnpngn"
-    ],
-    "mensaje": "mnenlnannninenvnenlnenzn1n9n nhnonlnan nmnin nanmnonrn nensnpnenrnon nqnunen nensntnen nmnunyn nbninennn nmnen nlnlnanmnon nmnenlnannninen ntnennngnon n1n9n nanonsn nmnindnon n1n5n0n ncnrnensnpnintnan"
-  },
-  {
     "celular": "3n0n2n6n4n5n9n2n3n2n",
     "rato": 90,
     "media": 120,
@@ -516,74 +409,29 @@ let perfiles = [
     "mensaje": "rnondnrningnonlnanrnan nsnintninon npnenlningnrnonsnon nnnunensntnrnansn ntnanrninfnansn nsnonnn ncnmnondnansn npnanrnan ntnondnon nlnon nrnincnon nqnunen nlnon npnansnanrnansn nrnantnon ndnen n1n0n n"
   },
   {
-    "celular": "3n0n1n0n4n6n1n8n8n4n",
-    "rato": 100,
-    "media": 150,
-    "hora": 200,
-    "lugar": "cnonlnonnninanln",
-    "codigos": [
-      "2n6n8n7n7n9n3n9n",
-      "2n6n8n7n7n9n8n5n",
-      "2n6n8n8n8n4n1n9n",
-      "2n6n8n9n0n8n9n3n"
-    ],
-    "otrosNumeros": [],
-    "images": [
-      "2n0n2n6n/n1n2n/n1n3n/n2n3n/n6n0n9nan1ncncn1n6n5n1ndn0n6n2n0nen6n2n0n7ncndncnen0n0n6n4n3n6n7n.njnpngn"
-    ],
-    "mensaje": "pnrnencninonsn ninnnvnennntnandnonsn nynan nlnan nhnanbninan nvninsntnon"
-  },
-  {
-    "celular": "3n1n5n4n6n8n4n1n1n9n",
-    "rato": 1,
-    "media": 1,
-    "hora": 1,
+    "celular": "3n2n0n9n7n3n9n1n2n0n",
+    "rato": 0,
+    "media": 0,
+    "hora": 0,
     "lugar": "nnon",
     "codigos": [
-      "2n6n3n1n3n6n6n9n",
-      "2n6n3n4n2n0n1n0n",
-      "2n6n3n4n2n5n5n5n",
-      "2n6n3n4n8n2n7n5n",
-      "2n6n3n5n8n9n0n3n",
-      "2n6n4n2n1n6n3n6n",
-      "2n6n4n2n1n6n8n0n",
-      "2n6n4n2n1n7n9n7n",
-      "2n6n4n2n2n1n2n1n",
-      "2n6n4n2n2n2n9n4n",
-      "2n6n4n2n7n7n9n5n",
-      "2n6n4n4n5n9n1n5n",
-      "2n6n4n7n0n5n3n6n",
-      "2n6n4n7n5n3n6n9n",
-      "2n6n4n8n0n8n6n3n",
-      "2n6n5n0n3n2n0n8n",
-      "2n6n5n2n0n3n4n1n",
-      "2n6n5n7n9n0n9n1n",
-      "2n6n5n9n3n0n2n3n",
-      "2n6n6n0n5n0n2n6n",
-      "2n6n6n3n3n4n4n9n",
-      "2n6n6n7n6n8n4n0n",
-      "2n6n6n7n7n0n1n2n",
-      "2n6n6n9n4n2n6n5n",
-      "2n6n7n0n9n5n8n3n",
-      "2n6n7n3n1n5n0n2n",
-      "2n6n7n3n2n0n2n1n",
-      "2n6n7n3n8n0n8n0n",
-      "2n6n7n3n8n2n2n8n",
-      "2n6n7n7n4n7n6n4n",
-      "2n6n8n2n0n6n1n6n",
-      "2n6n8n4n1n0n2n7n",
-      "2n6n8n8n6n9n0n7n"
+      "2n6n1n0n1n6n4n1n",
+      "2n6n1n0n1n7n1n1n",
+      "2n6n1n2n4n8n5n8n",
+      "2n6n1n5n5n8n0n6n",
+      "2n6n3n5n8n0n7n4n",
+      "2n6n5n7n8n4n8n2n",
+      "2n6n5n8n3n3n3n7n"
     ],
     "otrosNumeros": [
-      "3n1n1n2n7n3n4n1n7n5n",
-      "3n2n2n3n1n0n8n0n9n8n",
-      "3n1n2n5n3n1n9n9n1n3n"
+      "3n2n2n3n9n9n5n4n8n4n"
     ],
     "images": [
-      "2n0n2n6n/n0n5n/n0n1n/n8nbn/n7n6n3n4n4n8ndnandn2n4ndn3ndncn1n7n5ncn6n3nbn7nbn1nfn4n2nbndn1nbn.njnpngn",
-      "2n0n2n6n/n0n2n/n1n1n/n6n5n/n1nen0n4n0n4n0ncn9n5n0n8n2n6nbn2nen8ndn6n5nbnfndn4n9n2n0ncnan7n7n.njnpngn"
+      "2n0n2n6n/n0n7n/n0n5n/n5n9n/nfncn0n5n4nenfn7n4n7nfn1nbnfn9n2nanenfn6n0n5nfn5n2n4nan6nfn3nen6n.njnpngn",
+      "2n0n2n6n/n0n7n/n0n2n/ncn0n/n4n9nbnanfn6n7n2nan6ncnenan2n2nenfn9n0n8nfn3nan0n5n5n3nen2n3nenbn.njnpngn",
+      "2n0n2n5n/n1n0n/n0n5n/n8nbn/nbn7n8nendnan2nan7nbn7n7ndn6n2ncn8nfnan7n6nbndnan7nanen4ndn4n2n7n.njnpngn"
     ],
-    "mensaje": "unnnan nvninenjnan nfnenan nqnunen nynan nhnanbninan nvninsntnon ncnonnn nontnrnon nnnunmnenrnon"
+    "mensaje": "tnantninsn nensnan nfnenan nqnunen npnanrnencnen ntnrnanvnensntnin"
   },
   {
     "celular": "3n2n3n2n2n6n2n0n1n5n",
@@ -635,94 +483,78 @@ let perfiles = [
     "mensaje": "gnrnenynsn nvnonlnvnin ncnonnn nmnin npnrnonmnoncninnn nmnin nvnindnansnonyn nunnnan nnninan njnonvnennn ncnonmnon ntnen ngnunsntnannn nan ntnin njnonvnennnensn nyn nmnanmnansnintnansn nmnonrn nyn ncn"
   },
   {
-    "celular": "3n1n1n4n6n5n3n1n3n7n",
-    "rato": 1,
-    "media": 300,
-    "hora": 400,
-    "lugar": "cnanmnbnunlnonsn",
-    "codigos": [
-      "1n9n9n4n0n6n2n3n",
-      "2n4n9n8n9n8n2n5n",
-      "2n5n0n9n0n7n6n3n",
-      "2n5n3n9n1n7n4n0n",
-      "2n5n4n1n4n4n7n6n",
-      "2n5n5n6n7n8n9n5n",
-      "2n5n5n7n1n1n7n0n",
-      "2n5n6n6n8n3n8n8n",
-      "2n5n6n9n5n7n5n7n",
-      "2n6n1n3n6n9n3n7n",
-      "2n6n1n4n1n2n5n6n",
-      "2n6n3n0n8n9n5n8n",
-      "2n6n7n5n3n3n5n5n",
-      "2n6n8n8n1n0n5n6n"
-    ],
-    "otrosNumeros": [
-      "3n0n2n3n9n0n0n6n7n5n",
-      "3n0n2n7n4n9n1n9n4n1n",
-      "3n1n5n0n7n7n5n0n3n9n",
-      "3n1n3n2n7n5n4n3n9n5n"
-    ],
-    "images": [
-      "2n0n2n5n/n1n0n/n1n4n/nbncn/n0n6n1ncnan7n7nananbncnbnen7n1n7nenan0n0n3n1n3n2n3n0nbn8n4n8n6n8n.njnpngn"
-    ],
-    "mensaje": "enlninmninnnandnon nanpnanrnencnen ntnanmnbninennn nunnn nmnannn nennn ngnanyn nyn ngningnonlnonsn ncnanmnbnunlnonsn"
-  },
-  {
-    "celular": "3n2n0n9n7n3n9n1n2n0n",
+    "celular": "3n2n1n2n2n1n9n6n0n2n",
     "rato": 0,
     "media": 0,
     "hora": 0,
     "lugar": "nnon",
     "codigos": [
-      "2n6n1n0n1n6n4n1n",
-      "2n6n1n0n1n7n1n1n",
-      "2n6n1n2n4n8n5n8n",
-      "2n6n1n5n5n8n0n6n",
-      "2n6n3n5n8n0n7n4n",
-      "2n6n5n7n8n4n8n2n",
-      "2n6n5n8n3n3n3n7n"
+      "2n4n8n3n3n3n5n0n",
+      "2n4n8n3n7n7n8n8n",
+      "2n4n8n7n1n9n9n3n",
+      "2n4n9n3n8n2n3n5n",
+      "2n4n9n9n5n7n9n9n",
+      "2n5n0n0n6n5n6n9n",
+      "2n5n1n6n2n7n0n8n",
+      "2n5n1n6n2n9n6n2n",
+      "2n5n1n6n4n0n9n3n",
+      "2n5n1n8n3n9n4n6n",
+      "2n5n1n8n8n4n3n0n",
+      "2n5n1n9n3n8n4n6n",
+      "2n5n1n9n3n9n5n9n",
+      "2n5n2n4n4n5n6n6n",
+      "2n5n2n4n8n7n1n3n",
+      "2n5n2n5n5n5n2n5n",
+      "2n5n2n5n8n7n1n1n",
+      "2n5n2n7n3n6n2n6n",
+      "2n5n2n9n2n4n8n3n",
+      "2n5n2n9n5n7n2n3n",
+      "2n5n3n0n6n8n7n2n",
+      "2n5n3n0n6n9n0n7n",
+      "2n5n3n0n6n9n5n6n",
+      "2n5n3n0n7n4n6n3n",
+      "2n5n3n0n9n5n0n2n",
+      "2n5n3n1n3n1n2n1n",
+      "2n5n3n8n3n6n5n3n",
+      "2n5n4n0n1n2n0n4n",
+      "2n5n4n2n3n4n6n3n",
+      "2n5n4n3n6n1n5n8n",
+      "2n5n4n4n1n0n4n2n",
+      "2n5n4n4n4n2n4n6n",
+      "2n5n4n5n9n8n5n6n",
+      "2n5n4n5n9n8n6n9n",
+      "2n5n4n9n0n8n2n4n",
+      "2n5n4n9n0n8n4n5n",
+      "2n5n4n9n0n8n7n8n",
+      "2n5n5n2n2n6n1n5n",
+      "2n5n5n6n3n1n1n5n",
+      "2n5n5n6n3n1n6n1n",
+      "2n5n8n4n4n8n5n1n",
+      "2n6n2n5n7n9n5n8n",
+      "2n6n4n3n7n1n3n3n",
+      "2n6n5n0n5n9n7n1n",
+      "2n6n6n9n5n1n7n0n",
+      "2n6n7n8n9n0n8n0n",
+      "2n6n8n3n0n0n9n5n"
     ],
     "otrosNumeros": [
-      "3n2n2n3n9n9n5n4n8n4n"
+      "3n2n0n8n7n6n7n7n4n9n",
+      "3n1n3n8n2n5n4n4n0n7n",
+      "3n2n1n3n5n0n1n1n3n1n",
+      "3n2n3n2n3n3n8n1n3n0n",
+      "3n2n3n2n2n7n2n9n6n8n",
+      "3n2n3n2n8n1n7n2n3n8n",
+      "3n1n4n4n7n4n1n3n1n1n",
+      "3n2n3n2n3n4n8n9n4n2n",
+      "3n1n7n7n9n6n2n4n2n6n",
+      "3n1n6n3n3n0n6n3n2n3n",
+      "3n2n0n4n7n5n9n6n6n3n",
+      "3n1n6n9n4n0n3n9n4n8n"
     ],
     "images": [
-      "2n0n2n6n/n0n7n/n0n5n/n5n9n/nfncn0n5n4nenfn7n4n7nfn1nbnfn9n2nanenfn6n0n5nfn5n2n4nan6nfn3nen6n.njnpngn",
-      "2n0n2n6n/n0n7n/n0n2n/ncn0n/n4n9nbnanfn6n7n2nan6ncnenan2n2nenfn9n0n8nfn3nan0n5n5n3nen2n3nenbn.njnpngn",
-      "2n0n2n5n/n1n0n/n0n5n/n8nbn/nbn7n8nendnan2nan7nbn7n7ndn6n2ncn8nfnan7n6nbndnan7nanen4ndn4n2n7n.njnpngn"
+      "2n0n2n5n/n1n0n/n0n2n/ndnen/n4n1ndnen8n3n5n0n2n6n0n3n1n3n0n7n4n3nanfnfn4n9n2n8n2nen0n2n1nbnfn.njnpngn"
     ],
-    "mensaje": "tnantninsn nensnan nfnenan nqnunen npnanrnencnen ntnrnanvnensntnin"
-  },
-  {
-    "celular": "3n1n0n8n5n7n5n2n6n1n",
-    "rato": 1,
-    "media": 1,
-    "hora": 1,
-    "lugar": "nnon",
-    "codigos": [
-      "2n5n0n1n3n2n6n7n",
-      "2n5n0n1n8n0n2n6n",
-      "2n5n2n3n8n7n2n0n",
-      "2n5n4n7n4n9n6n9n",
-      "2n5n4n7n4n9n7n9n",
-      "2n5n4n7n4n9n8n2n",
-      "2n5n4n7n4n9n8n9n",
-      "2n5n5n0n7n4n1n9n",
-      "2n5n5n0n7n4n3n4n",
-      "2n5n5n0n7n4n4n2n",
-      "2n5n5n0n7n4n5n9n",
-      "2n5n7n2n5n9n1n4n",
-      "2n6n4n7n0n4n6n8n"
-    ],
-    "otrosNumeros": [
-      "3n2n0n6n6n7n5n8n6n4n",
-      "3n2n0n9n3n7n4n3n9n9n",
-      "3n1n1n2n9n5n6n0n1n2n",
-      "3n1n3n4n3n6n7n5n4n3n"
-    ],
-    "images": [
-      "2n0n2n6n/n0n4n/n2n4n/ndn0n/nfn4n2nfn0ncnfn6n5n2n9n2n9nbndn9n9n8n7n5nfnen7n0nen3nen4n0n6n1nen.njnpngn"
-    ],
-    "mensaje": "snannntnannndnenrnenannnan nynan"
+    "mensaje": "rnensnenrnvnandnon nlnan nmnonnnan"
   },
   {
     "celular": "3n1n1n5n4n2n8n1n7n7n",
@@ -835,6 +667,219 @@ let perfiles = [
       "2n0n2n6n/n0n2n/n0n1n/nen9n/n2nbn2n8nbnanfn8n7nenen0n1n3n0n6n0n4n4n8n1n5n1n4n7ncn0nfn5ndn7n9n.njnpngn"
     ],
     "mensaje": "onansninsn ncnunlnon nynan"
+  },
+  {
+    "celular": "3n1n2n6n0n1n2n6n5n6n",
+    "rato": 80,
+    "media": 100,
+    "hora": 150,
+    "lugar": "sninnngnanpnunrn",
+    "codigos": [
+      "2n6n8n2n0n3n8n1n",
+      "2n6n8n2n0n3n8n4n",
+      "2n6n8n2n0n4n0n0n"
+    ],
+    "otrosNumeros": [],
+    "images": [
+      "2n0n2n6n/n1n1n/n1n0n/nen2n/nbn6n1n6nan2ncndnan6nfn8n4ndnbn8n1n3nbnfn5nanfn9n0n5nenenbnbnbn1n.njnpngn"
+    ],
+    "mensaje": "tnanrninfnansn ndninsnpnonnninbnlnensn nrnantnon n8n0n0n0n0n nandnincninonnnanln nrnantnon nannnanln n2n0n0n nennncnunennntnrnon ncnonnn npnrnontnencncninnn ndninfnenrnennntnensn npnonsnincninonnnensn"
+  },
+  {
+    "celular": "3n1n2n2n3n0n5n0n5n3n",
+    "rato": 1,
+    "media": 1,
+    "hora": 1,
+    "lugar": "nnon",
+    "codigos": [
+      "2n6n4n6n6n1n8n2n",
+      "2n6n4n7n9n3n1n8n",
+      "2n6n5n2n1n6n6n0n",
+      "2n6n7n3n2n3n5n3n",
+      "2n6n8n7n6n7n9n3n"
+    ],
+    "otrosNumeros": [
+      "3n2n1n3n2n3n3n1n0n8n"
+    ],
+    "images": [
+      "2n0n2n6n/n1n1n/n2n4n/n9nen/ndn4nanbnan8n6ncn2n0n8n8nendncn5nan6nbn4nbn6n4ndnan6n4n5nan3n9n6n.njnpngn",
+      "2n0n2n6n/n0n5n/n2n5n/nfncn/n1nan6n3nan7n5nendnbn7n6n6n0n8n0ncn7n4nanen8n0n3n7nen2nfn5n6n5n0n.njnpngn"
+    ],
+    "mensaje": "vninenjnan"
+  },
+  {
+    "celular": "3n1n4n4n3n3n3n5n4n8n",
+    "rato": 130,
+    "media": 1,
+    "hora": 180,
+    "lugar": "dnonmnincninlninon",
+    "codigos": [
+      "2n6n6n1n8n2n9n4n",
+      "2n6n7n0n8n9n8n4n",
+      "2n6n8n0n7n8n9n4n"
+    ],
+    "otrosNumeros": [
+      "3n1n7n0n8n2n9n2n2n3n"
+    ],
+    "images": [
+      "2n0n2n6n/n0n7n/n2n8n/nbncn/n6ndn3n6n1n1ncn8n3n6n3n7n3n4n4n8nanbn5n0ndn0n9n9ncnan9n8n5nan1nan.njnpngn"
+    ],
+    "mensaje": "hnonlnan nmnin nanmnonrn nsnonyn nannntnonnnenlnlnan ntnen nonfnrnenzncnon nenlnengnannncninan nsnennnsnunanlnindnandn nyn ndninsncnrnencninnn nennn nunnnan nsnonlnan nenxnpnenrninennncninan nsnin nbn"
+  },
+  {
+    "celular": "3n5n0n6n0n8n9n5n3n3n",
+    "rato": 80,
+    "media": 120,
+    "hora": 160,
+    "lugar": "cnhnanpninnnenrnon",
+    "codigos": [
+      "2n5n7n6n1n8n8n2n",
+      "2n5n7n7n4n6n0n6n",
+      "2n5n7n7n8n3n7n2n",
+      "2n6n1n0n9n0n6n3n",
+      "2n6n1n8n7n4n4n0n"
+    ],
+    "otrosNumeros": [],
+    "images": [
+      "2n0n2n6n/n1n1n/n1n0n/n2n2n/n3n4n7n3ncn1ncndnan9n5n7nbn3nenfn6nfncncnfnfn7ndn0n5n6n6nencn2nfn.njnpngn",
+      "2n0n2n5n/n0n8n/n2n9n/nfn1n/nanbnen4n9ndn7nfn7n5nen5ndncncn4n6n9nfn7nbn0n5nbn1nbn1n0n0nen4nan.njnpngn"
+    ],
+    "mensaje": "mnenlnannninenvnenlnenzn1n9n nhnonlnan nmnin nanmnonrn nensnpnenrnon nqnunen nensntnen nmnunyn nbninennn nmnen nlnlnanmnon nmnenlnannninen ntnennngnon n1n9n nanonsn nmnindnon n1n5n0n ncnrnensnpnintnan"
+  },
+  {
+    "celular": "3n0n1n0n4n6n1n8n8n4n",
+    "rato": 100,
+    "media": 150,
+    "hora": 200,
+    "lugar": "cnonlnonnninanln",
+    "codigos": [
+      "2n6n8n7n7n9n3n9n",
+      "2n6n8n7n7n9n8n5n",
+      "2n6n8n8n8n4n1n9n",
+      "2n6n8n9n0n8n9n3n"
+    ],
+    "otrosNumeros": [],
+    "images": [
+      "2n0n2n6n/n1n2n/n1n3n/n2n3n/n6n0n9nan1ncncn1n6n5n1ndn0n6n2n0nen6n2n0n7ncndncnen0n0n6n4n3n6n7n.njnpngn"
+    ],
+    "mensaje": "pnrnencninonsn ninnnvnennntnandnonsn nynan nlnan nhnanbninan nvninsntnon"
+  },
+  {
+    "celular": "3n1n5n4n6n8n4n1n1n9n",
+    "rato": 1,
+    "media": 1,
+    "hora": 1,
+    "lugar": "nnon",
+    "codigos": [
+      "2n6n3n1n3n6n6n9n",
+      "2n6n3n4n2n0n1n0n",
+      "2n6n3n4n2n5n5n5n",
+      "2n6n3n4n8n2n7n5n",
+      "2n6n3n5n8n9n0n3n",
+      "2n6n4n2n1n6n3n6n",
+      "2n6n4n2n1n6n8n0n",
+      "2n6n4n2n1n7n9n7n",
+      "2n6n4n2n2n1n2n1n",
+      "2n6n4n2n2n2n9n4n",
+      "2n6n4n2n7n7n9n5n",
+      "2n6n4n4n5n9n1n5n",
+      "2n6n4n7n0n5n3n6n",
+      "2n6n4n7n5n3n6n9n",
+      "2n6n4n8n0n8n6n3n",
+      "2n6n5n0n3n2n0n8n",
+      "2n6n5n2n0n3n4n1n",
+      "2n6n5n7n9n0n9n1n",
+      "2n6n5n9n3n0n2n3n",
+      "2n6n6n0n5n0n2n6n",
+      "2n6n6n3n3n4n4n9n",
+      "2n6n6n7n6n8n4n0n",
+      "2n6n6n7n7n0n1n2n",
+      "2n6n6n9n4n2n6n5n",
+      "2n6n7n0n9n5n8n3n",
+      "2n6n7n3n1n5n0n2n",
+      "2n6n7n3n2n0n2n1n",
+      "2n6n7n3n8n0n8n0n",
+      "2n6n7n3n8n2n2n8n",
+      "2n6n7n7n4n7n6n4n",
+      "2n6n8n2n0n6n1n6n",
+      "2n6n8n4n1n0n2n7n",
+      "2n6n8n8n6n9n0n7n"
+    ],
+    "otrosNumeros": [
+      "3n1n1n2n7n3n4n1n7n5n",
+      "3n2n2n3n1n0n8n0n9n8n",
+      "3n1n2n5n3n1n9n9n1n3n"
+    ],
+    "images": [
+      "2n0n2n6n/n0n5n/n0n1n/n8nbn/n7n6n3n4n4n8ndnandn2n4ndn3ndncn1n7n5ncn6n3nbn7nbn1nfn4n2nbndn1nbn.njnpngn",
+      "2n0n2n6n/n0n2n/n1n1n/n6n5n/n1nen0n4n0n4n0ncn9n5n0n8n2n6nbn2nen8ndn6n5nbnfndn4n9n2n0ncnan7n7n.njnpngn"
+    ],
+    "mensaje": "unnnan nvninenjnan nfnenan nqnunen nynan nhnanbninan nvninsntnon ncnonnn nontnrnon nnnunmnenrnon"
+  },
+  {
+    "celular": "3n1n1n4n6n5n3n1n3n7n",
+    "rato": 1,
+    "media": 300,
+    "hora": 400,
+    "lugar": "cnanmnbnunlnonsn",
+    "codigos": [
+      "1n9n9n4n0n6n2n3n",
+      "2n4n9n8n9n8n2n5n",
+      "2n5n0n9n0n7n6n3n",
+      "2n5n3n9n1n7n4n0n",
+      "2n5n4n1n4n4n7n6n",
+      "2n5n5n6n7n8n9n5n",
+      "2n5n5n7n1n1n7n0n",
+      "2n5n6n6n8n3n8n8n",
+      "2n5n6n9n5n7n5n7n",
+      "2n6n1n3n6n9n3n7n",
+      "2n6n1n4n1n2n5n6n",
+      "2n6n3n0n8n9n5n8n",
+      "2n6n7n5n3n3n5n5n",
+      "2n6n8n8n1n0n5n6n"
+    ],
+    "otrosNumeros": [
+      "3n0n2n3n9n0n0n6n7n5n",
+      "3n0n2n7n4n9n1n9n4n1n",
+      "3n1n5n0n7n7n5n0n3n9n",
+      "3n1n3n2n7n5n4n3n9n5n"
+    ],
+    "images": [
+      "2n0n2n5n/n1n0n/n1n4n/nbncn/n0n6n1ncnan7n7nananbncnbnen7n1n7nenan0n0n3n1n3n2n3n0nbn8n4n8n6n8n.njnpngn"
+    ],
+    "mensaje": "enlninmninnnandnon nanpnanrnencnen ntnanmnbninennn nunnn nmnannn nennn ngnanyn nyn ngningnonlnonsn ncnanmnbnunlnonsn"
+  },
+  {
+    "celular": "3n1n0n8n5n7n5n2n6n1n",
+    "rato": 1,
+    "media": 1,
+    "hora": 1,
+    "lugar": "nnon",
+    "codigos": [
+      "2n5n0n1n3n2n6n7n",
+      "2n5n0n1n8n0n2n6n",
+      "2n5n2n3n8n7n2n0n",
+      "2n5n4n7n4n9n6n9n",
+      "2n5n4n7n4n9n7n9n",
+      "2n5n4n7n4n9n8n2n",
+      "2n5n4n7n4n9n8n9n",
+      "2n5n5n0n7n4n1n9n",
+      "2n5n5n0n7n4n3n4n",
+      "2n5n5n0n7n4n4n2n",
+      "2n5n5n0n7n4n5n9n",
+      "2n5n7n2n5n9n1n4n",
+      "2n6n4n7n0n4n6n8n"
+    ],
+    "otrosNumeros": [
+      "3n2n0n6n6n7n5n8n6n4n",
+      "3n2n0n9n3n7n4n3n9n9n",
+      "3n1n1n2n9n5n6n0n1n2n",
+      "3n1n3n4n3n6n7n5n4n3n"
+    ],
+    "images": [
+      "2n0n2n6n/n0n4n/n2n4n/ndn0n/nfn4n2nfn0ncnfn6n5n2n9n2n9nbndn9n9n8n7n5nfnen7n0nen3nen4n0n6n1nen.njnpngn"
+    ],
+    "mensaje": "snannntnannndnenrnenannnan nynan"
   },
   {
     "celular": "3n1n8n3n8n6n8n1n3n1n",
@@ -989,30 +1034,6 @@ let perfiles = [
       "2n0n2n6n/n0n6n/n2n9n/n9n0n/n4n3n5n8n9nbn7n3n7nan0ndncnbn3nbnan5ncnfncn5n9n3n6n7n7n5n4n4n1n6n.njnpngn"
     ],
     "mensaje": "mnin nsnenrnvnincninon ncnunensntnan n3n0n0n nlnan nhnonrnan nsnenxnon nonrnanln nvnangninnnanln ncnonnn npnrnensnenrnvnantninvnon ntnen nhnangnon nenln nanmnonrn ndnenlnincninonsnon ncnonnntnennnindn"
-  },
-  {
-    "celular": "3n2n2n7n4n6n1n7n3n0n",
-    "rato": 70,
-    "media": 100,
-    "hora": 150,
-    "lugar": "sninnngnanpnunrn",
-    "codigos": [
-      "2n6n8n1n9n1n9n0n",
-      "2n6n8n2n4n1n2n4n",
-      "2n6n8n4n4n1n0n6n",
-      "2n6n8n5n0n7n1n1n",
-      "2n6n8n5n0n8n3n8n",
-      "2n6n8n7n4n8n6n6n",
-      "2n6n8n9n6n3n4n8n",
-      "2n6n8n9n7n3n1n4n",
-      "2n6n8n9n9n3n3n0n",
-      "2n6n9n1n3n5n9n8n"
-    ],
-    "otrosNumeros": [],
-    "images": [
-      "2n0n2n6n/n1n1n/n2n4n/n6nan/n7n3n9nan3n7n7n7nan8n5nan8ndnen0n9n7n6nen4nen0ndn7n5n7ndn7n7n2ncn.njnpngn"
-    ],
-    "mensaje": "hnonlnan nanmnonrn ncnonmnon nensntnansn nunnn ngnunsntnon nsnanlnundnanrntnen nmnunjnenrn nrnencnonnnoncnindnan nnnancninonnnanln nhnen ninnntnenrnnnancninonnnanln nsnonyn nxninmnennnan nmnunjnenrn n"
   },
   {
     "celular": "3n2n2n3n3n4n7n0n8n5n",
@@ -1589,47 +1610,6 @@ let perfiles = [
     "mensaje": "mnennn nvninpn npnonlntnincnan nensntnrnincntnan npnonrn nsnengnunrnindnandn nnnon nancnenpntnon ncnlninennntnensn ncnonnn nvnenrnrnungnansn non nannnonmnanlnansn nnntninmnansn nsnanlnundn npnrninmnen"
   },
   {
-    "celular": "3n2n1n2n3n1n3n7n2n2n",
-    "rato": 80,
-    "media": 110,
-    "hora": 200,
-    "lugar": "hnonmnencnennntnenrn",
-    "codigos": [
-      "2n3n8n3n3n7n1n1n",
-      "2n4n0n9n3n7n2n5n",
-      "2n4n9n6n2n1n6n5n",
-      "2n5n0n7n6n6n1n4n",
-      "2n5n0n7n9n6n5n8n",
-      "2n5n0n9n6n8n6n8n",
-      "2n5n1n2n4n8n6n5n",
-      "2n5n5n0n3n0n3n3n",
-      "2n5n5n0n3n7n2n6n",
-      "2n5n5n3n9n6n0n8n",
-      "2n5n7n1n2n3n3n8n",
-      "2n5n7n1n2n3n7n1n",
-      "2n5n7n6n2n6n8n5n",
-      "2n5n7n7n1n8n4n4n",
-      "2n5n7n7n4n3n8n2n",
-      "2n5n8n3n5n1n2n1n",
-      "2n5n8n3n5n1n3n4n",
-      "2n6n1n5n5n8n3n5n",
-      "2n6n1n5n5n8n5n8n",
-      "2n6n1n6n6n1n8n3n",
-      "2n6n1n6n6n1n9n5n",
-      "2n6n2n1n5n6n7n5n",
-      "2n6n3n2n7n8n4n2n",
-      "2n6n6n3n3n0n8n0n"
-    ],
-    "otrosNumeros": [
-      "3n1n4n5n7n8n5n9n8n1n1n",
-      "3n0n2n5n9n4n4n6n0n1n"
-    ],
-    "images": [
-      "2n0n2n5n/n1n1n/n2n3n/n5n0n/nenbn3nan1ndnan0n8nen1n4n1n6n2n6n7n8n2n1n0nbnbnan3ndn8n7nen0n1n9n.njnpngn"
-    ],
-    "mensaje": "snonyn nunnnan nhnenrnmnonsnan nmnen nlnlnanmnon nnninknonln nensncnonrntnsn nancnonmnpnanannntnen njnonvnennn nsnenxnin nyn nmnunyn ncnonmnpnlnancninennntnen nmnin nmninrnandnan nensn ntnannn ninnnon"
-  },
-  {
     "celular": "3n1n3n3n7n2n6n8n0n6n",
     "rato": 1,
     "media": 1,
@@ -1685,6 +1665,26 @@ let perfiles = [
       "2n0n2n6n/n1n0n/n1n5n/ndnbn/nen4nbn6n3n4n0n7n5nan3ncn0ncncncn9n8n9n2n7nfndn3n4ncnan1n0n3n2n8n.njnpngn"
     ],
     "mensaje": "nneninvnan nyn ncnanlnin"
+  },
+  {
+    "celular": "3n2n1n3n0n1n8n3n9n2n",
+    "rato": 70,
+    "media": 100,
+    "hora": 160,
+    "lugar": "sninnngnanpnunrn",
+    "codigos": [
+      "2n6n7n2n5n5n5n6n",
+      "2n6n8n1n9n4n8n9n",
+      "2n6n8n1n9n5n0n0n"
+    ],
+    "otrosNumeros": [
+      "3n2n1n2n0n8n8n5n1n5n"
+    ],
+    "images": [
+      "2n0n2n6n/n1n0n/n1n3n/n0ndn/n4n5n8n5nen0ncn7nen5n3n2n0nbn4n3n9nbn7nfn6n0n6n3nfnan7ncndnbndn2n.njnpngn",
+      "2n0n2n6n/n0n9n/n2n5n/ndnbn/n1n9n5ndnfn9n1nenbn3n8n2n7nbnbndn8ncn9nan7nancncn5ndn6nbn6n9n2n8n.njnpngn"
+    ],
+    "mensaje": "hnonlnan nanmnonrn nunbnincnancninnn ncnanlnln n3n nbn n1n4n n4n2n nanlntnincnon nhnontnenln nsninnngnanpnunrn ncnonnnfninrnmnanrn n1n0n nmninnnuntnonsn nannntnensn ndnen npnansnanrn nennntnrnandnan n"
   },
   {
     "celular": "3n2n3n6n5n6n3n3n6n0n",
